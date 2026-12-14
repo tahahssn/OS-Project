@@ -1,0 +1,30 @@
+# Display server
+xorg
+
+# XFCE desktop
+xfce4
+xfce4-goodies
+xfce4-terminal
+librsvg2-common
+arc-theme
+papirus-icon-theme
+
+# Login manager
+lightdm
+lightdm-gtk-greeter
+
+# Browser
+firefox-esr
+
+# Networking
+network-manager
+network-manager-gnome
+
+# Live system
+live-boot
+live-config
+live-config-systemd
+
+# User management
+user-setup
+sudo
